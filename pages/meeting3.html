@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTG-003 // PERTEMUAN 3 — NERV LKM DOCUMENTATION SYSTEM</title>
+  <meta name="description" content="NERV LKM DOCUMENTATION SYSTEM — Meeting 3: Sinkronisasi Final">
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/hud.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+
+  <!-- ═══ SCAN EFFECTS ══════════════════════════════════════ -->
+  <div class="scanlines"></div>
+  <div class="scan-sweep"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- ═══ SITE HEADER ═══════════════════════════════════════ -->
+  <header class="site-header"><!-- JS rendered --></header>
+
+  <!-- ═══ PAGE WRAPPER ══════════════════════════════════════ -->
+  <div class="page-wrapper">
+    <div class="content-layer page-enter">
+      <main class="main-container">
+
+        <!-- LOCKED WARNING (hidden by default) -->
+        <div class="warning-banner" id="locked-warning" style="display:none;margin-bottom:1.5rem">
+          <div class="warning-icon">⚠</div>
+          <span>ACCESS RESTRICTED — THIS MODULE IS NOT YET AVAILABLE. DATA WILL UNLOCK AFTER MEETING COMPLETION.</span>
+        </div>
+
+        <!-- MEETING HEADER -->
+        <section class="meeting-header hud-frame-full">
+          <div id="meeting-header-content">
+            <!-- JS rendered via navigation.js -->
+          </div>
+        </section>
+
+        <!-- SECTION: MATERIALS -->
+        <div class="section-divider">
+          <span>MODULE DATA STREAM</span>
+        </div>
+
+        <div class="sys-code" style="margin-bottom:1rem">
+          // 3 OPERATIONAL MODULES DETECTED — LOADING ARCHIVE DATA
+        </div>
+
+        <div class="materials-grid" id="materials-grid">
+          <!-- JS rendered via navigation.js -->
+        </div>
+
+        <!-- SECTION: NOTES -->
+        <div class="section-divider">
+          <span>SYSTEM LOG</span>
+        </div>
+
+        <div class="notes-terminal">
+          <div class="notes-content" id="meeting-notes">
+            <!-- JS rendered via navigation.js -->
+          </div>
+        </div>
+
+        <!-- MEETING NAVIGATION -->
+        <div class="telemetry-bar" style="margin-top:2rem;justify-content:space-between" id="telemetry-bar">
+          <a href="#" id="btn-prev-meeting" class="btn-back" style="font-size:0.6rem;padding:0.4rem 0.8rem">◂ PREV</a>
+          <div style="font-family:var(--font-terminal);font-size:0.58rem;color:var(--text-muted);letter-spacing:0.2em">
+            MEETING ARCHIVE RECORD
+          </div>
+          <a href="#" id="btn-next-meeting" class="btn-back" style="font-size:0.6rem;padding:0.4rem 0.8rem;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 100%,8px 100%)">NEXT ▸</a>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+  <footer class="site-footer"><!-- JS rendered --></footer>
+
+  <!-- ═══ SCRIPTS ═══════════════════════════════════════════ -->
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/navigation.js"></script>
+
+</body>
+</html>

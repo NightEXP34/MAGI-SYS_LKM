@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NERV // LKM COMMAND SYSTEM — INFORMATIKA 2025</title>
+  <meta name="description" content="NERV LKM Documentation System — Unit-03 Informatika 2025">
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/hud.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/boot.css">
+</head>
+<body>
+
+  <!-- ═══ BOOT SCREEN ═══════════════════════════════════════ -->
+  <div id="boot-screen"></div>
+
+  <!-- ═══ SCAN EFFECTS ══════════════════════════════════════ -->
+  <div class="scanlines"></div>
+  <div class="scan-sweep"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- ═══ SITE HEADER ═══════════════════════════════════════ -->
+  <header class="site-header"><!-- JS rendered --></header>
+
+  <!-- ═══ PAGE WRAPPER ══════════════════════════════════════ -->
+  <div class="page-wrapper">
+    <div class="content-layer">
+
+      <!-- ─── MAIN CONTENT ─────────────────────────────────── -->
+      <main class="main-container" style="padding-top:0">
+
+        <!-- COMMAND TITLE BLOCK -->
+        <section class="command-title-block reveal reveal-delay-1">
+          <div class="command-prefix">NERV // ARCHIVE SYSTEM ACTIVE</div>
+          <h1 class="command-main-title glitch-title" data-text="LKM COMMAND">
+            LKM <span class="accent">COMMAND</span>
+          </h1>
+          <div class="command-subtitle">DOCUMENTATION SYSTEM // INFORMATIKA ANGKATAN 2025</div>
+
+          <div class="title-diagnostic">
+            <div class="diag-item"><div class="diag-led green"></div>SYSTEM ONLINE</div>
+            <div class="diag-item"><div class="diag-led orange blink-slow"></div>ARCHIVE ACTIVE</div>
+            <div class="diag-item"><div class="diag-led cyan"></div>PILOT SYNC: 87.4%</div>
+            <div class="diag-item"><div class="diag-led orange"></div>MEETINGS: 5 LOGGED</div>
+          </div>
+        </section>
+
+        <!-- OVERALL PROGRESS -->
+        <div class="warning-banner reveal reveal-delay-2" style="margin-bottom:1.5rem">
+          <div class="warning-icon">!</div>
+          <span>LKM PROGRESS: 1/5 MEETINGS COMPLETE — SYSTEM ACTIVE — PILOT SYNCHRONIZATION REQUIRED</span>
+        </div>
+
+        <div class="panel reveal reveal-delay-2" style="margin-bottom:2rem">
+          <div class="panel-header">
+            <div class="panel-title">OVERALL MISSION PROGRESS</div>
+            <div class="panel-tag">SYS-PROG-01</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:1rem;margin-bottom:0.5rem">
+            <div style="flex:1" class="prog-bar">
+              <div class="prog-bar-fill" id="overall-progress-fill" style="width:0%"></div>
+            </div>
+            <div style="font-family:var(--font-display);font-size:0.8rem;font-weight:700;color:var(--col-orange);min-width:3rem;text-align:right" id="overall-progress-pct">0%</div>
+          </div>
+          <div style="display:flex;gap:2rem;margin-top:0.75rem">
+            <div class="data-row" style="flex:1;border:none;padding:0">
+              <span class="data-label">MEETINGS DONE</span>
+              <span class="data-value orange">1 / 5</span>
+            </div>
+            <div class="data-row" style="flex:1;border:none;padding:0">
+              <span class="data-label">NEXT SESSION</span>
+              <span class="data-value cyan">TBA</span>
+            </div>
+            <div class="data-row" style="flex:1;border:none;padding:0">
+              <span class="data-label">STATUS</span>
+              <span class="data-value green">ACTIVE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION LABEL -->
+        <div class="section-divider reveal reveal-delay-3">
+          <span>MISSION MODULE ARCHIVE</span>
+        </div>
+
+        <!-- PROGRESS NODES -->
+        <section class="progress-system reveal reveal-delay-3">
+          <div class="progress-system-header">
+            <div class="sys-label">// MEETING RECORD NODES — SELECT TO ACCESS</div>
+            <div class="sys-label blink-slow">▣ 5 NODES DETECTED</div>
+          </div>
+          <div class="nodes-grid" id="nodes-grid">
+            <!-- JS rendered via progress.js -->
+          </div>
+        </section>
+
+        <!-- PILOT STATUS SECTION -->
+        <div class="section-divider reveal reveal-delay-4">
+          <span>PILOT STATUS MATRIX</span>
+        </div>
+
+        <section class="pilot-system reveal reveal-delay-4">
+
+          <!-- MEMBER LIST PANEL -->
+          <div class="pilot-main-panel">
+            <div class="pilot-panel-header">
+              <div class="pilot-panel-title">PILOT ROSTER // GROUP STATUS</div>
+              <span class="badge badge-active">● SYNCHRONIZED</span>
+            </div>
+            <div class="pilot-panel-body">
+              <div style="margin-bottom:0.75rem">
+                <div style="font-family:var(--font-display);font-size:1rem;font-weight:700;color:var(--col-orange);letter-spacing:0.1em" id="group-name">
+                  UNIT-03 // KELOMPOK LKM
+                </div>
+                <div style="font-family:var(--font-terminal);font-size:0.6rem;color:var(--text-secondary);letter-spacing:0.15em" data-group-field="division">
+                  INFORMATIKA — ANGKATAN 2025
+                </div>
+              </div>
+              <div class="member-list" id="member-list">
+                <!-- JS rendered via progress.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- DIAGNOSTIC PANEL -->
+          <div class="diag-panel">
+            <div class="diag-panel-header">
+              <div class="diag-panel-title">GROUP DIAGNOSTICS</div>
+              <span class="badge badge-active">● ONLINE</span>
+            </div>
+            <div class="diag-body">
+
+              <div class="sync-hexagon">
+                <div style="display:flex;flex-direction:column;align-items:center;gap:0.5rem">
+                  <div class="hex-display">
+                    <div>
+                      <div class="hex-value">87%</div>
+                      <div class="hex-sub">SYNC</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="diag-stat">
+                <div class="diag-stat-label">
+                  <span>COORDINATION</span>
+                  <span>SYNCHRONIZED</span>
+                </div>
+                <div class="prog-bar prog-bar-green" data-fill="92%">
+                  <div class="prog-bar-fill" style="width:0%"></div>
+                </div>
+              </div>
+
+              <div class="diag-stat">
+                <div class="diag-stat-label">
+                  <span>STABILITY</span>
+                  <span>NOMINAL</span>
+                </div>
+                <div class="prog-bar prog-bar-cyan" data-fill="88%">
+                  <div class="prog-bar-fill" style="width:0%"></div>
+                </div>
+              </div>
+
+              <div class="diag-stat">
+                <div class="diag-stat-label">
+                  <span>MISSION PROGRESS</span>
+                  <span>20%</span>
+                </div>
+                <div class="prog-bar" data-fill="20%">
+                  <div class="prog-bar-fill" style="width:0%"></div>
+                </div>
+              </div>
+
+              <div class="diag-stat">
+                <div class="diag-stat-label">
+                  <span>PILOT MORALE</span>
+                  <span>HIGH</span>
+                </div>
+                <div class="prog-bar prog-bar-green" data-fill="91%">
+                  <div class="prog-bar-fill" style="width:0%"></div>
+                </div>
+              </div>
+
+              <div style="border-top:1px solid var(--bg-elevated);padding-top:0.75rem;display:flex;flex-direction:column;gap:0.4rem">
+                <div class="data-row">
+                  <span class="data-label">MEMBERS</span>
+                  <span class="data-value green">11 ACTIVE + 1 GHOST</span>
+                </div>
+                <div class="data-row">
+                  <span class="data-label">GROUP STATUS</span>
+                  <span class="data-value orange">SYNCHRONIZED</span>
+                </div>
+                <div class="data-row">
+                  <span class="data-label">OVERALL RATING</span>
+                  <span class="data-value cyan">A — EXCELLENT</span>
+                </div>
+                <div class="data-row">
+                  <span class="data-label">MTG COMPLETE</span>
+                  <span class="data-value orange">1 / 5</span>
+                </div>
+                <div class="data-row">
+                  <span class="data-label">NEXT SESSION</span>
+                  <span class="data-value cyan">TBA</span>
+                </div>
+                <div class="data-row">
+                  <span class="data-label">LAST SYNC</span>
+                  <span class="data-value">28 APR 2026</span>
+                </div>
+              </div>
+
+              <!-- EVA UNIT STATUS MINI -->
+              <div style="border-top:1px solid var(--bg-elevated);padding-top:0.75rem;margin-top:0.25rem">
+                <div style="font-family:var(--font-terminal);font-size:0.55rem;color:var(--text-muted);letter-spacing:0.2em;margin-bottom:0.6rem">// EVA UNIT COMBAT READINESS</div>
+                <div style="display:flex;flex-direction:column;gap:0.35rem">
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--col-orange);width:2.5rem;flex-shrink:0">UNIT-01</div>
+                    <div class="prog-bar" style="flex:1;height:0.4rem" data-fill="96%"><div class="prog-bar-fill" style="width:0%"></div></div>
+                    <div style="font-family:var(--font-display);font-size:0.5rem;color:var(--col-orange);width:2.5rem;text-align:right">96%</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--col-cyan);width:2.5rem;flex-shrink:0">UNIT-02</div>
+                    <div class="prog-bar prog-bar-cyan" style="flex:1;height:0.4rem" data-fill="89%"><div class="prog-bar-fill" style="width:0%"></div></div>
+                    <div style="font-family:var(--font-display);font-size:0.5rem;color:var(--col-cyan);width:2.5rem;text-align:right">89%</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--col-green);width:2.5rem;flex-shrink:0">UNIT-03</div>
+                    <div class="prog-bar prog-bar-green" style="flex:1;height:0.4rem" data-fill="84%"><div class="prog-bar-fill" style="width:0%"></div></div>
+                    <div style="font-family:var(--font-display);font-size:0.5rem;color:var(--col-green);width:2.5rem;text-align:right">84%</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--text-secondary);width:2.5rem;flex-shrink:0">GHOST</div>
+                    <div class="prog-bar" style="flex:1;height:0.4rem;opacity:0.4" data-fill="0%"><div class="prog-bar-fill" style="width:0%;background:var(--text-muted)"></div></div>
+                    <div style="font-family:var(--font-display);font-size:0.5rem;color:var(--text-muted);width:2.5rem;text-align:right">ERR</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- LKM MISSION TIMELINE MINI -->
+              <div style="border-top:1px solid var(--bg-elevated);padding-top:0.75rem;margin-top:0.25rem">
+                <div style="font-family:var(--font-terminal);font-size:0.55rem;color:var(--text-muted);letter-spacing:0.2em;margin-bottom:0.6rem">// LKM MISSION TIMELINE</div>
+                <div style="display:flex;flex-direction:column;gap:0.3rem">
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="width:0.5rem;height:0.5rem;border-radius:50%;background:var(--col-green);flex-shrink:0"></div>
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--col-green)">MTG-01 — COMPLETE // 28 APR 2026</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="width:0.5rem;height:0.5rem;border-radius:50%;background:var(--bg-elevated);border:1px solid var(--text-muted);flex-shrink:0"></div>
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--text-muted)">MTG-02 — LOCKED // TBA</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="width:0.5rem;height:0.5rem;border-radius:50%;background:var(--bg-elevated);border:1px solid var(--text-muted);flex-shrink:0"></div>
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--text-muted)">MTG-03 — LOCKED // TBA</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="width:0.5rem;height:0.5rem;border-radius:50%;background:var(--bg-elevated);border:1px solid var(--text-muted);flex-shrink:0"></div>
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--text-muted)">MTG-04 — LOCKED // UNKNOWN</div>
+                  </div>
+                  <div style="display:flex;align-items:center;gap:0.5rem">
+                    <div style="width:0.5rem;height:0.5rem;border-radius:50%;background:var(--bg-elevated);border:1px solid var(--col-orange);flex-shrink:0"></div>
+                    <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--col-orange)">MTG-05 — PENDING // UNKNOWN</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ANGEL THREAT LEVEL -->
+              <div style="border-top:1px solid var(--bg-elevated);padding-top:0.75rem;margin-top:0.25rem">
+                <div style="font-family:var(--font-terminal);font-size:0.55rem;color:var(--text-muted);letter-spacing:0.2em;margin-bottom:0.5rem">// THREAT ASSESSMENT</div>
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <div style="font-family:var(--font-terminal);font-size:0.55rem;color:var(--col-green)">▣ PATTERN: BLUE</div>
+                  <div style="font-family:var(--font-terminal);font-size:0.55rem;color:var(--col-green)">CLEAR</div>
+                </div>
+                <div style="font-family:var(--font-terminal);font-size:0.5rem;color:var(--text-muted);margin-top:0.3rem;line-height:1.6">
+                  No angel activity detected. Field perimeter secure. Maintain pilot readiness for next synchronization.
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </section>
+
+        <!-- TELEMETRY -->
+        <div class="diag-sep" style="margin:2rem 0 1rem"></div>
+        <div class="telemetry-bar" id="telemetry-bar">
+          <!-- JS rendered -->
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+  <footer class="site-footer"><!-- JS rendered --></footer>
+
+  <!-- ═══ SCRIPTS ═══════════════════════════════════════════ -->
+  <script src="js/data.js"></script>
+  <script src="js/boot.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/progress.js"></script>
+
+</body>
+</html>

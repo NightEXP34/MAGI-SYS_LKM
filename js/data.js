@@ -1,0 +1,181 @@
+const SITE_DATA = {
+
+  // ─── GROUP / PILOT STATUS ─────────────────────────────────
+  group: {
+    name:       "UNIT-03 // KELOMPOK OSPEK",
+    codename:   "GRP-03",
+    division:   "INFORMATIKA — ANGKATAN 2025",
+    faculty:    "Fakultas Ilmu Komputer",
+    university: "Universitas Pasundan",
+    status:     "ACTIVE",
+    sync_rate:  "87.4%",
+    stability:  "NOMINAL",
+    coordination: "SYNCHRONIZED"
+  },
+
+  // ─── MEMBERS ──────────────────────────────────────────────
+  members: [
+    { index: "M1", name: "SHAFA RABBANI FITYATUL MUKARRAMAH", role: "EVA Operator",    sync: null,  status: "OPERATOR", photo: null },
+    { index: "M2", name: "AINI NURFADHILAH",                  role: "EVA Operator",    sync: null,  status: "OPERATOR", photo: null },
+    { index: "01", name: "FAUZI AWALUDIN KAMAL",              role: "Ketua Kelompok",  sync: "96%", status: "ONLINE",   photo: null },
+    { index: "02", name: "RAMA MORISTA PRATAMA",              role: "Anggota",         sync: "87%", status: "ONLINE",   photo: null },
+    { index: "03", name: "CANDRA DARAJAT",                    role: "Anggota",         sync: "ERR", status: "UNKNOWN",  photo: null },
+    { index: "04", name: "ALFIDI RAHADIANTO",                 role: "Anggota",         sync: "83%", status: "ONLINE",   photo: null },
+    { index: "05", name: "MUHAMMAD ARSYA ANUGRAH PUTRA",      role: "Anggota",         sync: "89%", status: "ONLINE",   photo: null },
+    { index: "06", name: "NANDA SINTIA PUTRI",                role: "Anggota",         sync: "81%", status: "ONLINE",   photo: null },
+    { index: "07", name: "MUHAMMAD MUFTI FARIED",             role: "Anggota",         sync: "85%", status: "ONLINE",   photo: null },
+    { index: "08", name: "TIARA WILDA NURHAYATI",             role: "Anggota",         sync: "80%", status: "ONLINE",   photo: null },
+    { index: "09", name: "MUHAMMAD YUSUF ISKANDAR",           role: "Anggota",         sync: "88%", status: "ONLINE",   photo: null },
+    { index: "10", name: "LUTHFIYYAH RAMA SAUSAN",            role: "Anggota",         sync: "84%", status: "ONLINE",   photo: null },
+    { index: "11", name: "AZIZAH DWI SURYANINGTYAS",          role: "Anggota",         sync: "82%", status: "ONLINE",   photo: null },
+  ],
+
+  // ─── MEETINGS ─────────────────────────────────────────────
+  meetings: [
+    {
+      id:       1,
+      slug:     "meeting1",
+      percent:  20,
+      status:   "COMPLETE",
+      lock:     "active",
+      title:    "INISIALISASI SISTEM",
+      subtitle: "PERKENALAN & ORIENTASI DASAR",
+      date:     "2026-04-25",
+      dateDisplay: "25 APRIL 2026",
+      time:     "08:00 — 12:00 WIB",
+      location: "Gedung A — Aula Utama",
+      facilitator: "Panitia LKM 2026",
+      modules:  3,
+      notes: [
+        "Semua peserta hadir tepat waktu sesuai protokol.",
+        "Materi perkenalan berjalan sesuai jadwal yang ditetapkan.",
+        "Kelompok berhasil menyelesaikan semua sesi hari pertama.",
+        "Koordinasi antar anggota mulai terbentuk dengan baik."
+      ],
+      materials: [
+        {
+          code:    "MAT-01A",
+          index:   "01",
+          title:   "ANALISIS & PENGEMBANGAN MASYARAKAT",
+          speaker: "Pemateri: A. Ace | Moderator: A. Aria M.P.",
+          description:
+            "Proses memahami kondisi masyarakat secara menyeluruh untuk merancang dan melaksanakan upaya perubahan yang bertujuan meningkatkan kualitas hidup masyarakat secara berkelanjutan. Mencakup analisis mendalam, perencanaan program, dan evaluasi dampak.",
+          topics: [
+            "Tiga perspektif organisasi: Perumusan, Implementasi, Evaluasi",
+            "Analisis masyarakat: proses memahami kondisi suatu kelompok secara sistematis",
+            "Pengembangan masyarakat: proses terencana untuk meningkatkan kualitas hidup",
+            "Contoh: pemberdayaan, pemanfaatan potensi, penyelesaian masalah",
+            "Tujuan: meningkatkan kesejahteraan sosial & ekonomi, mengembangkan potensi lokal",
+            "Prinsip: partisipasi aktif, keadilan sosial, kemandirian, berbasis data, inklusivitas",
+            "Metode: observasi, wawancara, FGD, survei, Participatory Rural Appraisal, Social Mapping",
+            "Faktor pendorong internal & eksternal (globalisasi, teknologi, kebijakan pemerintah)",
+            "Alat analisis: Strength, Weakness, Opportunity, Threats (SWOT)",
+            "Tahapan: identifikasi masalah → analisis kebutuhan → perencanaan → implementasi → evaluasi → keberlanjutan",
+            "Tantangan: partisipasi masyarakat rendah, keterbatasan sumber daya, konflik kepentingan"
+          ],
+          status: "DATA LOADED"
+        },
+        {
+          code:    "MAT-01B",
+          index:   "02",
+          title:   "DINAMIKA SOSIAL & POLITIK",
+          speaker: "Pemateri: A. Arul | Moderator: —",
+          description:
+            "Kajian tentang pergerakan dan perubahan dalam struktur sosial-politik masyarakat. Meliputi ideologi, sikap kritis, peran teknologi, serta bagaimana mahasiswa informatika dapat berkontribusi dalam ekosistem informasi yang sehat.",
+          topics: [
+            "Ideologi kiri & kanan muncul saat reformasi Prancis (kiri: komunis/sosialis; kanan: konservatif)",
+            "Konsep dasar ideologi: kesejahteraan (tengah), ketertiban berbasis aturan (kanan → kapitalisme)",
+            "Moderat & kritis: sikap salah = fanatik buta (tidak mampu menganalisis secara objektif)",
+            "Sikap benar: mampu berpikir objektif dari 2 sisi",
+            "Moderat: pandangan lebih luas, pemikiran ke depan",
+            "Kritis: sebelum bertindak, selalu dipikirkan lebih dahulu",
+            "Teknologi: membypass informasi — Positif: mempercepat akses; Negatif: Hoax",
+            "Peran mahasiswa informatika: edukasi kepada keluarga (minimal) tentang literasi digital",
+            "Fungsi utama web resmi: pusat konsolidasi data, penyebaran manifesto, loket pelaporan publik",
+            "Kredibilitas informasi di website resmi lebih sulit ditambah dibanding standar medsos",
+            "Target konten: pencapaian jumlah media blow-up, pihak yang dituju, skenario, dll."
+          ],
+          status: "DATA LOADED"
+        },
+        {
+          code:    "MAT-01C",
+          index:   "03",
+          title:   "MANAJEMEN AKSI",
+          speaker: "Pemateri: A. Dafri",
+          description:
+            "Pemahaman tentang aksi demonstrasi sebagai model penyampaian pendapat, aspirasi, dan tuntutan secara kolektif. Mencakup mekanisme keputusan, perangkat aksi, perancangan, dan hal-hal yang perlu diperhatikan dalam pelaksanaan aksi.",
+          topics: [
+            "Aksi (demonstrasi): model penyampaian pendapat/tuntutan dengan massa tertentu & teknik tertentu tanpa birokrasi",
+            "Tujuan demonstrasi: menekan pembuat keputusan untuk melakukan sesuatu",
+            "Latar belakang: menutupnya jalur penyampaian aspirasi/tuntutan — metode dialog",
+            "Aspirasi rakyat diabaikan oleh anggota legislatif",
+            "Landasan hukum: UU No. 9/1998 tentang Mekanisme Penyampaian Pendapat di Muka Umum",
+            "Mekanisme keputusan aksi: analisis menggunakan SWOT (diskusi awal → pembentukan tim → diskusi lanjutan → aksi di lapangan)",
+            "Perangkat aksi: koordinator lapangan, orator, negosiator, agitator, logistik, tim kreatif, humas & media, border bar, dokumenter tim",
+            "Merancang aksi: planning perangkat, pelaksanaan, laporan pasca-aksi",
+            "Hal yang perlu diperhatikan: Tema/Grand Issue (up to date & relevan)",
+            "Sasaran target: pencapaian jumlah media blow-up dan pihak yang dituju",
+            "Skenario mencakup: rute, tokoh orator, happening art, dll."
+          ],
+          status: "DATA LOADED"
+        }
+      ]
+    },
+
+    {
+      id:       2,
+      slug:     "meeting2",
+      percent:  40,
+      status:   "LOCKED",
+      lock:     "locked",
+      title:    "KALIBRASI PROTOKOL I",
+    },
+
+    {
+      id:       3,
+      slug:     "meeting3",
+      percent:  60,
+      status:   "LOCKED",
+      lock:     "locked",
+      title:    "KALIBRASI PROTOKOL II",
+      
+    },
+
+
+    {
+      id:       4,
+      slug:     "meeting4",
+      percent:  80,
+      status:   "LOCKED",
+      lock:     "locked",
+      title:    "SINKRONISASI LANJUT I",
+    },
+
+    {
+      id:       5,
+      slug:     "meeting5",
+      percent:  99,
+      status:   "PENDING",
+      lock:     "locked",
+      title:    "SINKRONISASI FINAL",
+    }
+  ]
+
+};
+
+// ─── HELPER FUNCTIONS ─────────────────────────────────────
+function getMeetingById(id) {
+  return SITE_DATA.meetings.find(m => m.id === id) || null;
+}
+
+function getMeetingBySlug(slug) {
+  return SITE_DATA.meetings.find(m => m.slug === slug) || null;
+}
+
+function getGroupData() {
+  return SITE_DATA.group;
+}
+
+function getMembers() {
+  return SITE_DATA.members;
+}

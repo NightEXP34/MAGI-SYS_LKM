@@ -1,0 +1,388 @@
+/* ─── BOOT OVERLAY ────────────────────────────────────────── */
+#boot-screen {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: wait;
+}
+
+#boot-screen.exiting {
+  animation: boot-exit 0.8s ease-in forwards;
+}
+
+@keyframes boot-exit {
+  0%   { opacity: 1; transform: scale(1); }
+  40%  { opacity: 1; transform: scale(1.02); filter: brightness(2); }
+  60%  { opacity: 0; transform: scale(0.98); filter: brightness(0); }
+  100% { opacity: 0; pointer-events: none; }
+}
+
+/* ─── BOOT BACKGROUND EFFECTS ─────────────────────────────── */
+.boot-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,184,217,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,184,217,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+}
+
+.boot-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 40%,
+    rgba(0,0,0,0.9) 100%
+  );
+  pointer-events: none;
+}
+
+.boot-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0,0,0,0.15) 3px,
+    rgba(0,0,0,0.15) 4px
+  );
+  pointer-events: none;
+}
+
+/* ─── BOOT CONTENT ────────────────────────────────────────── */
+.boot-content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 680px;
+  padding: 2rem;
+}
+
+/* ─── BOOT HEADER (NERV LOGO) ─────────────────────────────── */
+.boot-logo-area {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.boot-org-name {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  letter-spacing: 0.5em;
+  color: rgba(232, 93, 4, 0.6);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.boot-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.boot-emblem-outer {
+  width: 80px;
+  height: 80px;
+  border: 2px solid var(--col-orange);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(232, 93, 4, 0.06);
+  position: relative;
+}
+
+.boot-emblem-inner {
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--col-orange-dim);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(232, 93, 4, 0.05);
+}
+
+.boot-emblem-core {
+  width: 10px;
+  height: 10px;
+  background: var(--col-orange);
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  box-shadow: 0 0 12px var(--col-orange-glow);
+}
+
+.boot-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 900;
+  color: var(--text-primary);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+.boot-title .accent { color: var(--col-orange); }
+
+.boot-subtitle {
+  font-family: var(--font-terminal);
+  font-size: 0.62rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.boot-version {
+  font-family: var(--font-terminal);
+  font-size: 0.55rem;
+  color: var(--text-muted);
+  letter-spacing: 0.15em;
+  margin-top: 0.5rem;
+}
+
+/* ─── BOOT DIAGNOSTICS ────────────────────────────────────── */
+.boot-diagnostics {
+  margin-bottom: 2rem;
+}
+
+.boot-diag-title {
+  font-family: var(--font-terminal);
+  font-size: 0.58rem;
+  color: var(--col-orange-dim);
+  letter-spacing: 0.2em;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.boot-log {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: 180px;
+  overflow: hidden;
+  position: relative;
+}
+
+.boot-log::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0; right: 0;
+  height: 40px;
+  background: linear-gradient(to bottom, transparent, #000);
+  pointer-events: none;
+}
+
+.boot-log-line {
+  font-family: var(--font-terminal);
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: all 0.25s ease;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.boot-log-line.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.log-prefix {
+  color: var(--col-orange-dim);
+  flex-shrink: 0;
+}
+
+.log-ok     { color: var(--col-green-lit); }
+.log-warn   { color: var(--col-amber); }
+.log-info   { color: var(--col-cyan); }
+.log-text   { color: var(--text-secondary); }
+.log-system { color: var(--text-terminal); }
+
+/* ─── BOOT PROGRESS BARS ──────────────────────────────────── */
+.boot-progress-area {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.boot-progress-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.boot-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boot-progress-name {
+  font-family: var(--font-terminal);
+  font-size: 0.58rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.boot-progress-pct {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  color: var(--col-orange);
+  font-weight: 700;
+}
+
+.boot-bar-track {
+  height: 3px;
+  background: rgba(255,255,255,0.05);
+  overflow: hidden;
+  position: relative;
+}
+
+.boot-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, var(--col-orange-dim), var(--col-orange));
+  transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.boot-bar-fill.cyan {
+  background: linear-gradient(to right, var(--col-cyan-dim), var(--col-cyan));
+}
+
+.boot-bar-fill.green {
+  background: linear-gradient(to right, var(--col-green-pale), var(--col-green-lit));
+}
+
+.boot-bar-fill::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -1px;
+  width: 3px;
+  height: 5px;
+  background: white;
+  box-shadow: 0 0 6px white;
+  opacity: 0.8;
+}
+
+/* ─── BOOT STATUS LINE ────────────────────────────────────── */
+.boot-status-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.boot-status-text {
+  font-family: var(--font-terminal);
+  font-size: 0.62rem;
+  color: var(--col-orange);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.boot-status-text::after {
+  content: '_';
+  animation: blink 0.8s step-end infinite;
+}
+
+.boot-seq-counter {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
+/* ─── BOOT HORIZONTAL LINES ───────────────────────────────── */
+.boot-h-line {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--col-orange-dim) 30%, var(--col-orange-dim) 70%, transparent);
+  margin: 1.5rem 0;
+  opacity: 0.4;
+}
+
+/* ─── BOOT READY STATE ────────────────────────────────────── */
+.boot-ready-flash {
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.boot-ready-flash.visible {
+  opacity: 1;
+  animation: flash-in 0.4s ease forwards;
+}
+
+.boot-ready-text {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--col-green-lit);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px rgba(82, 184, 101, 0.6);
+}
+
+/* ─── BOOT CORNER DECORATIONS ─────────────────────────────── */
+.boot-corner {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+}
+
+.boot-corner.tl { top: 1.5rem; left: 1.5rem; border-top: 2px solid var(--col-orange); border-left: 2px solid var(--col-orange); }
+.boot-corner.tr { top: 1.5rem; right: 1.5rem; border-top: 2px solid var(--col-orange); border-right: 2px solid var(--col-orange); }
+.boot-corner.bl { bottom: 1.5rem; left: 1.5rem; border-bottom: 2px solid var(--col-orange); border-left: 2px solid var(--col-orange); }
+.boot-corner.br { bottom: 1.5rem; right: 1.5rem; border-bottom: 2px solid var(--col-orange); border-right: 2px solid var(--col-orange); }
+
+/* ─── NERV SIDE DECORATIONS ───────────────────────────────── */
+.boot-side-deco {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.boot-side-deco.left { left: 1.5rem; align-items: flex-start; }
+.boot-side-deco.right { right: 1.5rem; align-items: flex-end; }
+
+.boot-side-bar {
+  height: 2px;
+  background: var(--col-orange-dim);
+}
+
+.boot-side-bar:nth-child(1) { width: 20px; }
+.boot-side-bar:nth-child(2) { width: 35px; }
+.boot-side-bar:nth-child(3) { width: 15px; }
+.boot-side-bar:nth-child(4) { width: 28px; }
+.boot-side-bar:nth-child(5) { width: 8px; }
+
+/* ─── RESPONSIVE BOOT ─────────────────────────────────────── */
+@media (max-width: 600px) {
+  .boot-content { padding: 1.5rem; }
+  .boot-title { font-size: 1.3rem; }
+  .boot-emblem { width: 60px; height: 60px; }
+  .boot-emblem-outer { width: 60px; height: 60px; }
+  .boot-side-deco { display: none; }
+  .boot-corner { width: 24px; height: 24px; }
+}
