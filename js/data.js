@@ -247,6 +247,24 @@ materials: [
             "Pengembangan dan Pembangunan Organisasi ini sangat penting untuk keberlanjutan. Pada pelaksanaannya diperlukan perencanaan, partisipasi dan evaluasi berlanjut agar dapat membentuk organisasi yang adaptif, efektif dan produktif."
           ],
           status: "DATA LOADED"
+        },
+        {
+          code:    "MAT-03C",
+          index:   "03",
+          title:   "KEKELUARGAAN",
+          speaker: "Pemateri: The. Anisa",
+          description:
+            " nilai dan suasana kebersamaan di mana setiap individu merasa terhubung bukan hanya oleh kepentingan formal, tetapi oleh rasa saling memiliki, peduli, dan bertanggung jawab layaknya keluarga. mencakup pentingnya empati, gotong royong, musyawarah, serta komunikasi yang hangat dan setara.",
+          topics: [
+            "Definisi: Sebuah ikatan emosional antar anggota yang didasarkan pada rasa saling percaya, menghormati, dan melindungi.",
+            "Visi: Menjadikan sebuah organisasi sebagai ekosistem yang mendukung pertumbuhan individu sekaligus mencapai tujuan bersama.",
+            "Untuk membangun rasa kekeluargaan, dibutuhkan 4 pilar penting: Komunikasi Terbuka: Tidak ada sekat informasi yang kaku; berani berpendapat tanpa rasa takut, Saling Percaya (Trust): Meyakini bahwa setiap anggota memberikan yang terbaik untuk tim, Rasa Memiliki (Sense of Belonging): Merasa bahwa kemajuan organisasi adalah tanggung jawab bersama, Kepedulian (Empathy): Peka terhadap kondisi rekan kerja, baik secara profesional maupun personal.",
+            "Mengapa kekeluargaan itu penting?: Meningkatkan Loyalitas: Anggota yang merasa disayangi cenderung bertahan lebih lama, Mengurangi Konflik Mederasi: Perbedaan pendapat diselesaikan dengan diskusi, bukan ego, Meningkatkan Produktivitas: Lingkungan yang nyaman membuat kreativitas mengalir lebih lancar, Mental Health: Mengurangi tingkat stres kerja karena adanya sistem pendukung (support system)..",
+            "Tantangan: Ego Sektoral: Merasa divisinya lebih penting dari yang lain, Senioritas Berlebihan: Adanya jarak yang terlalu lebar antara senior dan junior, Kurangnya Transparansi: Informasi yang tertutup memicu prasangka, Kesibukan Tugas: Terlalu fokus pada target teknis hingga lupa menjalin relasi manusiawi.",
+            "Langkah nyata: Gathering/Bonding: Kegiatan santai di luar jam kerja (makan bareng, outbound), Apresiasi Kecil: Merayakan ulang tahun anggota atau pencapaian kecil (ucapan selamat/hadiah), Sesi Curhat (Sharing Session): Menyediakan waktu khusus untuk mendengar keluh kesah anggota, Budaya "Tolong, Maaf, dan Terima Kasih": Membiasakan tiga kata sakti ini dalam interaksi sehari-hari.",
+            "Peran pemimpin: Mendengarkan lebih banyak daripada memerintah, Menjadi teladan dalam bersikap rendah hati, Adil dalam memberikan sanksi maupun penghargaan, Mengetahui kondisi anggotanya (tidak hanya soal tugas, tapi juga kabar mereka)."
+          ],
+          status: "DATA LOADED"
         }
       ]
     },
