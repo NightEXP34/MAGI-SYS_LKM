@@ -160,9 +160,7 @@ const SITE_DATA = {
             "Publik → profil, agenda, berita umum → transparansi",
             "Interrnal → draf keputusan → manajemen & taktis",
             "Rahasia → data kader, strategi → proteksi",
-            "Korelasi kompleksitas & resiko: semakin besar otoritas informasi, semakin tinggi resiko yang harus diintegrasi oleh seorang pemimpin",
-            "Siklus manajemen otoritas:",
-            "",
+            "Korelasi kompleksitas & resiko: semakin besar otoritas informasi, semakin tinggi resiko yang harus diintegrasi oleh seorang pemimpin"
           ],
           status: "DATA LOADED"
         },
