@@ -188,7 +188,6 @@ const SITE_DATA = {
       ]
     },
 
-
     {
       id:       3,
       slug:     "meeting3",
@@ -261,7 +260,7 @@ materials: [
             "Untuk membangun rasa kekeluargaan, dibutuhkan 4 pilar penting: Komunikasi Terbuka: Tidak ada sekat informasi yang kaku; berani berpendapat tanpa rasa takut, Saling Percaya (Trust): Meyakini bahwa setiap anggota memberikan yang terbaik untuk tim, Rasa Memiliki (Sense of Belonging): Merasa bahwa kemajuan organisasi adalah tanggung jawab bersama, Kepedulian (Empathy): Peka terhadap kondisi rekan kerja, baik secara profesional maupun personal.",
             "Mengapa kekeluargaan itu penting?: Meningkatkan Loyalitas: Anggota yang merasa disayangi cenderung bertahan lebih lama, Mengurangi Konflik Mederasi: Perbedaan pendapat diselesaikan dengan diskusi, bukan ego, Meningkatkan Produktivitas: Lingkungan yang nyaman membuat kreativitas mengalir lebih lancar, Mental Health: Mengurangi tingkat stres kerja karena adanya sistem pendukung (support system)..",
             "Tantangan: Ego Sektoral: Merasa divisinya lebih penting dari yang lain, Senioritas Berlebihan: Adanya jarak yang terlalu lebar antara senior dan junior, Kurangnya Transparansi: Informasi yang tertutup memicu prasangka, Kesibukan Tugas: Terlalu fokus pada target teknis hingga lupa menjalin relasi manusiawi.",
-            "Langkah nyata: Gathering/Bonding: Kegiatan santai di luar jam kerja (makan bareng, outbound), Apresiasi Kecil: Merayakan ulang tahun anggota atau pencapaian kecil (ucapan selamat/hadiah), Sesi Curhat (Sharing Session): Menyediakan waktu khusus untuk mendengar keluh kesah anggota, Budaya "Tolong, Maaf, dan Terima Kasih": Membiasakan tiga kata sakti ini dalam interaksi sehari-hari.",
+            "Langkah nyata: Gathering/Bonding: Kegiatan santai di luar jam kerja (makan bareng, outbound), Apresiasi Kecil: Merayakan ulang tahun anggota atau pencapaian kecil (ucapan selamat/hadiah), Sesi Curhat (Sharing Session): Menyediakan waktu khusus untuk mendengar keluh kesah anggota, Budaya Tolong, Maaf, dan Terima Kasih: Membiasakan tiga kata sakti ini dalam interaksi sehari-hari.",
             "Peran pemimpin: Mendengarkan lebih banyak daripada memerintah, Menjadi teladan dalam bersikap rendah hati, Adil dalam memberikan sanksi maupun penghargaan, Mengetahui kondisi anggotanya (tidak hanya soal tugas, tapi juga kabar mereka)."
           ],
           status: "DATA LOADED"
