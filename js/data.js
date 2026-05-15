@@ -199,7 +199,7 @@ const SITE_DATA = {
 subtitle: "ANALISIS, PEMBANGUNAN & PERANCANGAN ORGANISASI, & KEKELUARGAAN",
       date:     "2026-05-03",
       dateDisplay: "03 MAY 2026",
-      time:     "08:00 — 12:00 WIB",
+      time:     "08:00 — 13:00 WIB",
       location: "Gedung C — GOR MASHUD",
       facilitator: "Panitia LKM 2026",
       modules:  3,
