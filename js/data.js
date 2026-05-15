@@ -122,14 +122,74 @@ const SITE_DATA = {
       ]
     },
 
-    {
+   {
       id:       2,
       slug:     "meeting2",
       percent:  40,
-      status:   "LOCKED",
-      lock:     "locked",
-      title:    "KALIBRASI PROTOKOL I",
+      status:   "COMPLETE",
+      lock:     "active",
+      title:    "KALIBRASI PROTOKOL I"
+subtitle: "OTORITAS INFORMASI & RETORIKA",
+      date:     "2026-05-02",
+      dateDisplay: "02 MAY 2026",
+      time:     "08:00 — 12:00 WIB",
+      location: "Gedung B — TRIGATRA",
+      facilitator: "Panitia LKM 2026",
+      modules:  2,
+      notes: [
+        "Semua peserta hadir tepat waktu sesuai protokol.",
+        "Materi perkenalan berjalan sesuai jadwal yang ditetapkan.",
+        "Kelompok berhasil menyelesaikan semua sesi hari kedua.",
+        "Koordinasi antar anggota mulai terbentuk dengan baik."
+      ],
+materials: [
+        {
+          code:    "MAT-02A",
+          index:   "01",
+          title:   "OTORITAS INFORMASI",
+          speaker: "Pemateri: A. Ikmal",
+          description:
+            "Tingkat kredibilitas dan keahlian yang dimiliki sumber informasi (individu, lembaga, atau media) dalam menyajikan data yang akurat dan dapat dipertanggungjawabkan. Mengcskup cara untuk menilai validitas informasi, mencegah hoaks, serta membangun literasi digital di era banjir data",
+          topics: [
+            "Definisi otoritas informasi: kemampuan pemimpin dalam mengelola, , merahasiakan data untuk menjaga stabilitas dan kedaulatan organisasi",
+            "Tiga pilar utama: struktur, validasi, hak akses",
+            "Informatika arsitektur hukum: digital soveignity, otoritas tertinggi",
+            "Kritik sistomik 2025: 58 juta data pendidikan jatuh ketangan sindikat jahat",
+            "Vaws IGRS Komdigi: insiden & kronologi celah keamanan pada sistem IGRS membocorkan aset rahasia, kebocoran footage game rahasia yang belum rilis",
+            "Klarifikasi otoritas akses: ",
+            "Publik → profil, agenda, berita umum → transparansi",
+            "Interrnal → draf keputusan → manajemen & taktis",
+            "Rahasia → data kader, strategi → proteksi",
+            "Korelasi kompleksitas & resiko: semakin besar otoritas informasi, semakin tinggi resiko yang harus diintegrasi oleh seorang pemimpin",
+            "Siklus manajemen otoritas:",
+            "",
+          ],
+          status: "DATA LOADED"
+        },
+        {
+          code:    "MAT-02B",
+          index:   "02",
+          title:   "RETORIKA",
+          speaker: "Pemateri: A. Abdillah",
+          description:
+            "Seni atau teknik berkomunikasi secara persuasif melalui pilihan kata, struktur argumen, dan gaya penyampaian, baik lisan maupun tulisan. mencakup bagaimana pembicara atau penulis mempengaruhi sikap, keyakinan, dan tindakan audiens menggunakan strategi seperti ethos (kredibilitas), pathos (emosi), dan logos (logika)",
+          topics: [
+            "Definisi Retorika: Seni berbicara secara epik atau persuasi untuk mempengaruhi suatu kelompok agar suatu ajakan itu tersampaikan. Retorika tidak boleh pasif agar penyampaian tidak membosankan. Retorika bukan teori, tetapi praktik nyata yang harus terus diasah",
+            "Tujuan: untuk mempengaruhi audiens dengan menggunakan bahasa yang tepat dan juga strategis",
+            "Prinsip dasar: ",
+            "Ethos (kredibilitas): pembicara yang berkaitan dengan kualitas, kepercayaan, dan kemampuan orang yang menyampaikan materi",
+            "Pathos (emosi): yaitu cara pembicara memengaruhi perasaan audiens agar lebih tertarik dan terhubung dengan isi pembicaraan",
+            "Logos  (logika): yaitu penyampaian yang berdasarkan fakta, data, dan alasan yang masuk akal sehingga mudah dipahami dan diterima",
+            "Ruang lingkup:",
+            "Teknik bicara: story telling, bahasa tubuh & intonasi, struktur yang jelas, data & contoh konkret, Latihan",
+            "Memahami audience dan gaya bicara: harus cermat dalam memperhatikan, background audience, penyesuaian gaya bicara (formal atau non-formal), gunakan istilah yang relevan dengan audience",
+            "Peran Emosi, Logika, Dan Kredibilitas: sangat penting dimiliki oleh seseorang yang beretorika dengan penyampaian yang persuasif. Emosi dan logika untuk relevan, kredibilitas itu kemampuan pribadi seseorang yang beretorika"
+          ],
+          status: "DATA LOADED"
+        }
+      ]
     },
+
 
     {
       id:       3,
