@@ -193,12 +193,44 @@ const SITE_DATA = {
       id:       3,
       slug:     "meeting3",
       percent:  60,
-      status:   "LOCKED",
-      lock:     "locked",
+      status:   "COMPLETE",
+      lock:     "active",
       title:    "KALIBRASI PROTOKOL II",
-      
+subtitle: "ANALISIS, PEMBANGUNAN & PERANCANGAN ORGANISASI, & KEKELUARGAAN",
+      date:     "2026-05-03",
+      dateDisplay: "03 MAY 2026",
+      time:     "08:00 — 12:00 WIB",
+      location: "Gedung C — GOR MASHUD",
+      facilitator: "Panitia LKM 2026",
+      modules:  3,
+      notes: [
+        "Semua peserta hadir tepat waktu sesuai protokol.",
+        "Materi perkenalan berjalan sesuai jadwal yang ditetapkan.",
+        "Kelompok berhasil menyelesaikan semua sesi hari ketiga.",
+        "Koordinasi antar anggota mulai terbentuk dengan baik."
+      ],
+materials: [
+        {
+          code:    "MAT-03A",
+          index:   "01",
+          title:   "ANALISIS ORGANISASI",
+          speaker: "Pemateri: A. Fauzan",
+          description:
+            "Tingkat kredibilitas dan keahlian yang dimiliki sumber informasi (individu, lembaga, atau media) dalam menyajikan data yang akurat dan dapat dipertanggungjawabkan. Mengcskup cara untuk menilai validitas informasi, mencegah hoaks, serta membangun literasi digital di era banjir data",
+          topics: [
+            "Pengertian:  Analisis organisasi adalah proses memahami kondisi organisasi untuk menemukan masalah, potensi, dan arah perbaikan",
+            "Tujuan: Menahui kondisinya keorganisasi, mengidentifikasi akar masalah, mendukung keputusan yang lebih tepat, menjadi dasar perbaikan strategi",
+            "Ruang Lingkup: Internal → struktur, SDM, budaya kerja, komunikasi, Eksternal → peluang, tantangan, aturan, Hubungan keduanya → faktor luar mempengaruhi gerak organisasi.",
+           "Prinsip yang harus dijaga: Ilmiah, Rasional, Objektif, Kritis, Empiris-teoritis.",
+            "Cara Mengumpulkan dana Membaca Data: Observasi terhadap aktivitas, Wawancara atau diskusi, Studi dokumen seperti aturan, program kerja, Klasifikasi temuan menjadi masalah, potensi, peluang, dan Risiko berdasarkan SWOT",
+            "Analisis Menuju Problem Solving: Temukan fakta utama, Cari akar masalah, Susun alternatif solusi, Tentukan yindak lanjut",
+            "Inti Problem Solving: Solusi harus menjawab masalah yang nyata, Prioritas ditentukan berdasarkan data dan dampak, Keputusan harus bisa dilaksanakan oleh organisasi, Evaluasi diperlukan untuk melihat efektivitas solusi",
+            "Evaluasi itu ada di akhir. Sedangkan analisis itu ada di awal, saat berlangsung dan di akhir"
+          ],
+          status: "DATA LOADED"
+        },
+      ]
     },
-
 
     {
       id:       4,
