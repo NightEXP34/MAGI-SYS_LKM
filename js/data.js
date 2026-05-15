@@ -128,7 +128,7 @@ const SITE_DATA = {
       percent:  40,
       status:   "COMPLETE",
       lock:     "active",
-      title:    "KALIBRASI PROTOKOL I"
+      title:    "KALIBRASI PROTOKOL I",
       subtitle: "OTORITAS INFORMASI & RETORIKA",
       date:     "2026-05-02",
       dateDisplay: "02 MAY 2026",
