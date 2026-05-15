@@ -129,7 +129,7 @@ const SITE_DATA = {
       status:   "COMPLETE",
       lock:     "active",
       title:    "KALIBRASI PROTOKOL I"
-subtitle: "OTORITAS INFORMASI & RETORIKA",
+      subtitle: "OTORITAS INFORMASI & RETORIKA",
       date:     "2026-05-02",
       dateDisplay: "02 MAY 2026",
       time:     "08:00 — 12:00 WIB",
@@ -142,7 +142,7 @@ subtitle: "OTORITAS INFORMASI & RETORIKA",
         "Kelompok berhasil menyelesaikan semua sesi hari kedua.",
         "Koordinasi antar anggota mulai terbentuk dengan baik."
       ],
-materials: [
+      materials: [
         {
           code:    "MAT-02A",
           index:   "01",
