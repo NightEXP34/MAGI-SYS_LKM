@@ -226,7 +226,7 @@ function renderOverallProgress() {
   if (!bar) return;
 
   // Meetings 1 & 2 complete (40%), meetings 3-5 locked
-  const pct = 40;
+  const pct = 60;
   setTimeout(() => {
     bar.style.width = pct + '%';
     const label = document.getElementById('overall-progress-pct');
