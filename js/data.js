@@ -216,7 +216,7 @@ materials: [
           title:   "ANALISIS ORGANISASI",
           speaker: "Pemateri: A. Fauzan",
           description:
-            "Tingkat kredibilitas dan keahlian yang dimiliki sumber informasi (individu, lembaga, atau media) dalam menyajikan data yang akurat dan dapat dipertanggungjawabkan. Mengcskup cara untuk menilai validitas informasi, mencegah hoaks, serta membangun literasi digital di era banjir data",
+            "pendekatan sistematis untuk memahami struktur, proses, budaya, dan kinerja suatu organisasi. mencakup kajian tentang bagaimana elemen-elemen seperti hierarki, pembagian kerja, sistem komunikasi, pengambilan keputusan, serta faktor lingkungan eksternal mempengaruhi efektivitas dan keberlanjutan organisasi.",
           topics: [
             "Pengertian:  Analisis organisasi adalah proses memahami kondisi organisasi untuk menemukan masalah, potensi, dan arah perbaikan",
             "Tujuan: Menahui kondisinya keorganisasi, mengidentifikasi akar masalah, mendukung keputusan yang lebih tepat, menjadi dasar perbaikan strategi",
