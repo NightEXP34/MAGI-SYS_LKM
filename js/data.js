@@ -229,6 +229,25 @@ materials: [
           ],
           status: "DATA LOADED"
         },
+        {
+          code:    "MAT-03B",
+          index:   "02",
+          title:   "PENGEMBANGAN & PEMBANGUNAN ORGANISASI",
+          speaker: "Pemateri: A. Wildan",
+          description:
+            "serangkaian upaya terencana dan berkelanjutan untuk meningkatkan efektivitas organisasi melalui intervensi yang berakar pada nilai-nilai humanis, partisipasi, dan proses kolaboratif",
+          topics: [
+            "Pengertian Pembangunan: Proses terencana untuk meningkatkan efektivitas organisasi, Fokus pada perbaikan sistem, struktur, budaya dan sumber daya manusia, Melibatkan perubahan berkelanjutan demi tujuan jangka panjang",
+            "Tujuan: Meningkatkan produktivitas dan efisiensi kerja, Menyesuaikan organisasi dengan perubahan lingkungan, Meningkatkan kualitas SDM dan kepemimpinan, Menciptakan budaya kerja yang positif",
+            "Pengertian Pengembangan: Proses berkelanjutan untuk meningkatkan kemampuan organisasi, Melibatkan intervensi terhadap pelaku, stuktur dan teknologi, Bertujuan mencapai efektivitas organisasi jangka panjang",
+            "Ciri_ciri: Berorientasi pada perubahan yang terencana, Melibatkan seluruh anggota organisasi, Bersifat partisipatif dan kolaboratif, Fokus pada peningkatan efektivitas kinerja.",
+            "Faktor Pendukung: Kepemimpina yang visioner, Budaya organisasi yang adaptif, Sistem komunikasi yang efektif, SDM yang kompeten dan terbuka terhadap perubahan.",
+            "Tahapan: Identifikasi kebutuhan perubahan, Perencanaan interverensi dan strategi, Implementasi perubahan, Evaluasi dan tindak lanjut.",
+            "Manfaat: Meningkatkan efektivitas organisasi, Meningkatkan komunikasi internal, Membentuk anggota yang unggulan, Meningkatkan mutu produk dan layanan.",
+            "Pengembangan dan Pembangunan Organisasi ini sangat penting untuk keberlanjutan. Pada pelaksanaannya diperlukan perencanaan, partisipasi dan evaluasi berlanjut agar dapat membentuk organisasi yang adaptif, efektif dan produktif."
+          ],
+          status: "DATA LOADED"
+        }
       ]
     },
 
