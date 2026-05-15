@@ -254,7 +254,7 @@ materials: [
           title:   "KEKELUARGAAN",
           speaker: "Pemateri: The. Anisa",
           description:
-            " nilai dan suasana kebersamaan di mana setiap individu merasa terhubung bukan hanya oleh kepentingan formal, tetapi oleh rasa saling memiliki, peduli, dan bertanggung jawab layaknya keluarga. mencakup pentingnya empati, gotong royong, musyawarah, serta komunikasi yang hangat dan setara.",
+            "nilai dan suasana kebersamaan di mana setiap individu merasa terhubung bukan hanya oleh kepentingan formal, tetapi oleh rasa saling memiliki, peduli, dan bertanggung jawab layaknya keluarga. mencakup pentingnya empati, gotong royong, musyawarah, serta komunikasi yang hangat dan setara.",
           topics: [
             "Definisi: Sebuah ikatan emosional antar anggota yang didasarkan pada rasa saling percaya, menghormati, dan melindungi.",
             "Visi: Menjadikan sebuah organisasi sebagai ekosistem yang mendukung pertumbuhan individu sekaligus mencapai tujuan bersama.",
