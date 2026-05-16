@@ -272,9 +272,14 @@ materials: [
       id:       4,
       slug:     "meeting4",
       percent:  80,
-      status:   "LOCKED",
-      lock:     "locked",
+      status:   "COMPLETE",
+      lock:     "active",
       title:    "SINKRONISASI LANJUT I",
+       date:     "2026-05-16",
+      dateDisplay: "16 MAY 2026",
+      time:     "08:00 — 14:00 WIB",
+      location: "Gedung B — TRIGATRA",
+      facilitator: "Panitia LKM 2026",
     },
 
     {
